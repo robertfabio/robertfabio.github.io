@@ -1,28 +1,227 @@
+/* Magic Duel — pixel page. Every frame, icon and sprite comes from the game's own atlas. */
+@font-face {
+  font-family: "Rocket";
+  src: url("fonts/kenney-rocket.ttf") format("truetype");
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pixelify";
+  src: url("fonts/pixelify-sans.ttf") format("truetype");
+  font-weight: 400 700;
+  font-display: swap;
+}
+
 :root {
-  --bg: #120d1f;
-  --panel: #1d1530;
-  --line: #3a2d5c;
-  --text: #ece6ff;
-  --muted: #b7aad8;
+  --stone: #241c33;
   --gold: #ffcf4a;
-  --cyan: #6fe3ff;
+  --gold-shadow: #7a3b12;
+  --parchment: #efe6d2;
+  --dim: #b9a9d6;
+  --lime: #b6f03c;
+  --lime-ink: #1f2e05;
+  --ice: #8fe9ff;
+  --px: 3px; /* one art pixel */
 }
+
 * { box-sizing: border-box; }
-html, body { margin: 0; background: var(--bg); color: var(--text); }
+
+html { background: var(--stone); }
+
 body {
-  font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  background-image: radial-gradient(circle at 50% -20%, #2b1c52 0%, var(--bg) 60%);
+  margin: 0;
+  color: var(--parchment);
+  font: 400 19px/1.55 "Pixelify", system-ui, sans-serif;
+  background: var(--stone) url("img/floor_mosaic.png") repeat;
+  background-size: 192px 192px;
+  image-rendering: pixelated;
   min-height: 100vh;
+  position: relative;
 }
-main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
-img.hero { width: 100%; border-radius: 10px; border: 2px solid var(--line); image-rendering: pixelated; display: block; }
-h1 { color: var(--gold); font-size: 2rem; margin: 28px 0 4px; letter-spacing: .02em; }
-h2 { color: var(--cyan); font-size: 1.15rem; margin: 28px 0 6px; }
-p, li { color: var(--text); }
-.muted { color: var(--muted); font-size: .95rem; }
-.tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 6px; padding: 0; list-style: none; }
-.tags li { background: var(--panel); border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; font-weight: 600; font-size: .95rem; }
-.card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 8px 22px 18px; margin-top: 24px; }
-a { color: var(--cyan); }
-nav { display: flex; gap: 18px; margin-top: 30px; flex-wrap: wrap; }
-footer { margin-top: 40px; color: var(--muted); font-size: .85rem; }
+/* dim the dungeon floor so text reads; flat, no gradient */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: rgba(22, 15, 33, 0.78);
+  pointer-events: none;
+  z-index: 0;
+}
+body > * { position: relative; z-index: 1; }
+
+img, .sprite, .frame, .phone { image-rendering: pixelated; }
+
+a { color: var(--ice); text-underline-offset: 3px; }
+a:hover { color: #ffffff; }
+a:focus-visible, button:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 3px;
+}
+
+.wrap { max-width: 1040px; margin: 0 auto; padding: 24px 20px 56px; }
+
+/* ---- top bar */
+.bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--gold); }
+.brand img { width: 40px; height: 40px; }
+.brand span { font: 400 18px/1 "Rocket", "Pixelify", sans-serif; letter-spacing: 1px; }
+
+/* ---- pixel frame: the game's panel 9-slice at 3x */
+.frame {
+  border: 18px solid transparent;
+  border-image: url("img/panel.png") 6 fill / 18px / 0 stretch;
+  padding: 6px 14px 10px;
+}
+
+/* ---- hero */
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 40px;
+  align-items: center;
+  margin-top: 28px;
+}
+.table { display: flex; flex-direction: column; align-items: center; position: relative; }
+
+.phone {
+  --w: 356px; /* 160 art px at 2x + bezel */
+  width: var(--w);
+  padding: 12px 18px;
+  background: #0f0b17;
+  /* stepped corners = pixel-rounded bezel */
+  clip-path: polygon(
+    0 9px, 3px 9px, 3px 6px, 6px 6px, 6px 3px, 9px 3px, 9px 0,
+    calc(100% - 9px) 0, calc(100% - 9px) 3px, calc(100% - 6px) 3px, calc(100% - 6px) 6px, calc(100% - 3px) 6px, calc(100% - 3px) 9px, 100% 9px,
+    100% calc(100% - 9px), calc(100% - 3px) calc(100% - 9px), calc(100% - 3px) calc(100% - 6px), calc(100% - 6px) calc(100% - 6px), calc(100% - 6px) calc(100% - 3px), calc(100% - 9px) calc(100% - 3px), calc(100% - 9px) 100%,
+    9px 100%, 9px calc(100% - 3px), 6px calc(100% - 3px), 6px calc(100% - 6px), 3px calc(100% - 6px), 3px calc(100% - 9px), 0 calc(100% - 9px)
+  );
+  position: relative;
+}
+.phone::after { /* camera dot on the bezel, on the phone's own bottom side */
+  content: "";
+  position: absolute;
+  right: 6px;
+  top: calc(50% - 3px);
+  width: 6px;
+  height: 6px;
+  background: #3a2e52;
+}
+.phone.far::after { right: auto; left: 6px; }
+.phone img { display: block; width: 100%; height: auto; }
+
+.gap {
+  height: 46px;
+  width: 100%;
+  position: relative;
+}
+.gap p {
+  margin: 0;
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--dim);
+  font-size: 15px;
+}
+
+/* the spell: leaves the near phone, crosses the table, lands in the far one */
+.orb {
+  position: absolute;
+  left: 50%;
+  width: 42px;
+  height: 42px;
+  margin-left: -21px;
+  background: url("img/orb.png") 0 0 / 168px 42px no-repeat;
+  animation: spin 0.4s steps(4) infinite, fly 2.6s cubic-bezier(.45, .05, .55, .95) infinite;
+  filter: drop-shadow(0 0 6px rgba(255, 150, 40, .9));
+}
+@keyframes spin { to { background-position: -168px 0; } }
+@keyframes fly {
+  0% { top: 78%; opacity: 0; }
+  8% { opacity: 1; }
+  92% { opacity: 1; }
+  100% { top: 12%; opacity: 0; }
+}
+
+h1 {
+  margin: 0;
+  font: 400 clamp(44px, 7vw, 72px)/1 "Rocket", "Pixelify", sans-serif;
+  color: var(--gold);
+  text-shadow: var(--px) var(--px) 0 var(--gold-shadow), calc(var(--px) * 2) calc(var(--px) * 2) 0 #2a1208;
+  letter-spacing: 2px;
+}
+.pitch { font-size: 22px; max-width: 30ch; margin: 18px 0 22px; }
+
+.stamps { display: flex; flex-wrap: wrap; gap: 16px; margin: 0 0 22px; padding: 0; list-style: none; }
+.stamps li {
+  background: var(--lime);
+  color: var(--lime-ink);
+  font-weight: 700;
+  font-size: 20px;
+  padding: 4px 12px;
+  /* hard pixel outline, square corners notched by the shadows */
+  box-shadow:
+    0 calc(var(--px) * -1) 0 0 var(--lime-ink),
+    0 var(--px) 0 0 var(--lime-ink),
+    calc(var(--px) * -1) 0 0 0 var(--lime-ink),
+    var(--px) 0 0 0 var(--lime-ink),
+    0 calc(var(--px) * 3) 0 0 rgba(0, 0, 0, .45);
+}
+.soon { color: var(--dim); margin: 0; }
+
+/* ---- sections */
+h2 {
+  font: 700 26px/1.2 "Pixelify", sans-serif;
+  color: var(--gold);
+  margin: 0 0 14px;
+  text-shadow: var(--px) var(--px) 0 #2a1208;
+}
+.section { margin-top: 56px; }
+
+.how { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+.how li { display: grid; grid-template-columns: 48px 1fr; gap: 16px; align-items: center; }
+.how img { width: 48px; height: auto; }
+
+.roster { display: flex; flex-wrap: wrap; gap: 28px 36px; margin: 0; padding: 0; list-style: none; }
+.roster li { width: 120px; text-align: center; }
+.sprite {
+  width: 64px;
+  height: 112px;
+  margin: 0 auto 6px;
+  background-repeat: no-repeat;
+  background-size: 256px 112px;
+  animation: idle 0.7s steps(4) infinite;
+}
+@keyframes idle { to { background-position: -256px 0; } }
+.roster strong { display: block; color: var(--parchment); font-size: 20px; }
+.roster span { color: var(--dim); font-size: 16px; }
+
+.two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 36px; }
+
+footer { margin-top: 56px; color: var(--dim); font-size: 16px; }
+footer nav { display: flex; flex-wrap: wrap; gap: 8px 26px; margin-bottom: 10px; }
+
+/* ---- long text pages (privacy) */
+.doc { max-width: 760px; margin: 28px auto 0; }
+.doc h1 { font-size: clamp(30px, 5vw, 44px); line-height: 1.15; }
+.doc h2 { font-size: 22px; margin-top: 28px; }
+.doc p, .doc li { max-width: 68ch; }
+.doc .meta { color: var(--dim); font-size: 16px; }
+.doc ul { padding-left: 22px; }
+.doc li { margin: 6px 0; }
+.doc li::marker { color: var(--gold); }
+
+@media (max-width: 820px) {
+  .hero, .two { grid-template-columns: 1fr; }
+  .phone { --w: min(356px, 92vw); }
+  .pitch { max-width: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .orb { animation: none; top: 30%; }
+  .sprite { animation: none; }
+}
+
+.list { margin: 0; padding-left: 22px; }
+.list li { margin: 8px 0; }
+.list li::marker { color: var(--gold); }
