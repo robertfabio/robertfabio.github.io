@@ -1,0 +1,49 @@
+# Magic Duel
+
+> Magic Duel is a free pixel-art duel game for Android with no ads. Two phones become a single arena over Bluetooth, with no internet: each one shows its own half, and the spell that leaves one screen enters the other. You tilt the phone to move, hold to charge your special spell, bounce attacks back with a well-timed ward and, when you lose a round, pick one of three powers. It has 5 characters, 12 powers and 15 languages, and you can create your own character from any AI-made picture.
+
+Full name: Magic Duel: Duelo de Magos. Author: Fábio Roberto. Android release on Google Play is coming soon (not yet published).
+
+## Key facts
+
+- Genre: two-player pixel-art wizard duel (action/arcade), also playable solo against a bot.
+- Platform: Android 7.0 or newer. PC and browser versions are in the works and not published yet.
+- Price: free. No ads, no in-app purchases, no accounts.
+- Connection: two phones link directly over Bluetooth / Wi-Fi Direct (or the same Wi-Fi network). No internet needed.
+- How it plays: each phone shows half of one arena; a spell leaving one screen enters the other. Tilt to move, tap to cast, hold to charge a special spell, parry with a ward, dash, and pick 1 of 3 powers after losing a round. Best of 5 rounds.
+- Modes: two-phone duel, two players on one phone, training against a bot (3 levels).
+- Characters: Aurora (ice lance), Ignis (fireball), Zombie (toxic shards), Nyx (chasing shadow), Professor (bouncing book). 12 powers.
+- Custom characters: any picture (for example one made with an image AI) is converted into an animated pixel-art character with its own name, spell and spell colour, and is shown on the opponent's phone in a duel. Ready-made skins can be downloaded for free.
+- Languages (15): Portuguese, English, Spanish, French, German, Italian, Indonesian, Russian, Ukrainian, Turkish, Polish, Vietnamese, Chinese, Japanese, Korean.
+- Privacy: no data collection, no servers; settings and match history stay on the device.
+
+## Pages
+
+- [Magic Duel (English)](https://robertfabio.github.io/magic-duel/en/): what the game is, how to play, how to create a character, FAQ
+- [Magic Duel (Português)](https://robertfabio.github.io/magic-duel/): página principal em português
+- [Free skins catalog](https://robertfabio.github.io/magic-duel/en/skins.html): 21 downloadable 160x28 PNG sprite sheets (CC0)
+- [FAQ](https://robertfabio.github.io/magic-duel/en/#faq): internet, ads, two phones, one phone, custom characters, devices, languages, data
+- [Create your own character](https://robertfabio.github.io/magic-duel/en/#create): 3 steps and the ready-made AI prompt
+- [Press kit](https://robertfabio.github.io/magic-duel/press.html): facts, images, credits and licences
+- [Privacy policy](https://robertfabio.github.io/magic-duel/privacy.html)
+
+## Other languages
+
+- [Español](https://robertfabio.github.io/magic-duel/es/)
+- [Français](https://robertfabio.github.io/magic-duel/fr/)
+- [Deutsch](https://robertfabio.github.io/magic-duel/de/)
+- [Italiano](https://robertfabio.github.io/magic-duel/it/)
+- [Bahasa Indonesia](https://robertfabio.github.io/magic-duel/id/)
+- [Русский](https://robertfabio.github.io/magic-duel/ru/)
+- [Українська](https://robertfabio.github.io/magic-duel/uk/)
+- [Türkçe](https://robertfabio.github.io/magic-duel/tr/)
+- [Polski](https://robertfabio.github.io/magic-duel/pl/)
+- [Tiếng Việt](https://robertfabio.github.io/magic-duel/vi/)
+- [简体中文](https://robertfabio.github.io/magic-duel/zh/)
+- [日本語](https://robertfabio.github.io/magic-duel/ja/)
+- [한국어](https://robertfabio.github.io/magic-duel/ko/)
+
+## Credits
+
+- Character and dungeon art: 16x16 DungeonTileset II by 0x72 (CC0) plus original Magic Duel art.
+- Fonts: Kenney Fonts (CC0), Pixelify Sans (OFL). Music: Juhani Junkala and cynicmusic (CC0).

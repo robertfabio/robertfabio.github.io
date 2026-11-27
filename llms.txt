@@ -1,0 +1,8 @@
+# robertfabio.github.io
+
+> Personal site of Fábio Roberto. This file points to the pages of the game Magic Duel hosted here.
+
+## Magic Duel
+
+- [Magic Duel](https://robertfabio.github.io/magic-duel/en/): free pixel-art wizard duel game for Android played on two phones over Bluetooth
+- [Details for language models](https://robertfabio.github.io/magic-duel/llms.txt): key facts, pages and credits
