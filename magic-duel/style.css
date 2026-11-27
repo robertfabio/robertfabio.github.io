@@ -289,7 +289,7 @@ footer nav { display: flex; flex-wrap: wrap; gap: 8px 26px; margin-bottom: 10px;
 .ba .arrow { color: var(--gold); font-size: 34px; font-weight: 700; }
 .ba img { width: 160px; height: 160px; display: block; }
 
-/* ---- skins: the 160x28 sheet, idle then run (8 frames), 4x */
+/* ---- skins: 8 frames (idle, then run) at 4x: 64x112 per frame; the sheet size is set inline */
 .skin {
   width: 64px;
   height: 112px;

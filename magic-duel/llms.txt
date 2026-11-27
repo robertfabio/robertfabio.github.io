@@ -21,7 +21,7 @@ Full name: Magic Duel: Duelo de Magos. Author: Fábio Roberto. Android release o
 
 - [Magic Duel (English)](https://robertfabio.github.io/magic-duel/en/): what the game is, how to play, how to create a character, FAQ
 - [Magic Duel (Português)](https://robertfabio.github.io/magic-duel/): página principal em português
-- [Free skins catalog](https://robertfabio.github.io/magic-duel/en/skins.html): 21 downloadable 160x28 PNG sprite sheets (CC0)
+- [Free skins catalog](https://robertfabio.github.io/magic-duel/en/skins.html): 24 downloadable sprite sheets (10 frames of 16x28, 1x to 4x PNG, CC0)
 - [FAQ](https://robertfabio.github.io/magic-duel/en/#faq): internet, ads, two phones, one phone, custom characters, devices, languages, data
 - [Create your own character](https://robertfabio.github.io/magic-duel/en/#create): 3 steps and the ready-made AI prompt
 - [Press kit](https://robertfabio.github.io/magic-duel/press.html): facts, images, credits and licences
