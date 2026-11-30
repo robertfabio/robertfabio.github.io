@@ -1,28 +1,91 @@
 # Magic Duel
 
-> Magic Duel is a free pixel-art duel game for Android with no ads. Two phones become a single arena over Bluetooth, with no internet: each one shows its own half, and the spell that leaves one screen enters the other. You tilt the phone to move, hold to charge your special spell, bounce attacks back with a well-timed ward and, when you lose a round, pick one of three powers. It has 5 characters, 12 powers and 15 languages, and you can create your own character from any AI-made picture.
+> Magic Duel is a free offline party game for Android: a 2 player wizard duel plus 7 more games for 2 to 4 phones in the same place, connected over local Wi-Fi or Bluetooth with no internet needed. No ads, no in-app purchases, no accounts, download under 10 MB.
 
-Full name: Magic Duel: Duelo de Magos. Author: Fábio Roberto. Android release on Google Play is coming soon (not yet published).
+Full name: Magic Duel: Duelo de Magos. Version 1.2.0. Author: Fábio Roberto. Android release on Google Play is coming soon (not yet published).
 
 ## Key facts
 
-- Genre: two-player pixel-art wizard duel (action/arcade), also playable solo against a bot.
-- Platform: Android 7.0 or newer. PC and browser versions are in the works and not published yet.
-- Price: free. No ads, no in-app purchases, no accounts.
-- Connection: two phones link directly over Bluetooth / Wi-Fi Direct (or the same Wi-Fi network). No internet needed.
-- How it plays: each phone shows half of one arena; a spell leaving one screen enters the other. Tilt to move, tap to cast, hold to charge a special spell, parry with a ward, dash, and pick 1 of 3 powers after losing a round. Best of 5 rounds.
-- Modes: two-phone duel, two players on one phone, training against a bot (3 levels).
-- Characters: Aurora (ice lance), Ignis (fireball), Zombie (toxic shards), Nyx (chasing shadow), Professor (bouncing book). 12 powers.
-- Custom characters: any picture (for example one made with an image AI) is converted into an animated pixel-art character with its own name, spell and spell colour, and is shown on the opponent's phone in a duel. Ready-made skins can be downloaded for free.
+- What it is: a pixel-art party game (action/arcade). Its core is a 2 player wizard duel where each phone shows half of one arena and a spell leaving one screen enters the other.
+- Party menu: a wheel picks the next game out of eight:
+  - Duel: The wizard duel, with spells, a ward and a dash.
+  - Hot Potato: Hit the potato back with your racket before it explodes. 2 players on one phone.
+  - Maze: Find the open gate at the top of a big, dark hedge maze. A monster hunts you by sound; if it catches you, you restart at the campfire.
+  - Pass the Bomb: Pass the bomb to someone else before the fuse runs out.
+  - Floor Fall: A big screen calls an element and every other floor tile falls. Shoving your friends is allowed.
+  - Statues: Move only while the giant eye is closed.
+  - Football: One small shared pitch, from 1 against 1 up to 2 against 2.
+  - Race: A race track full of hazards. First across the finish line wins.
+- Rooms: 2 to 4 phones play together in a room. The phone that creates the room acts as the server, so no internet and no external server are needed; the phones must be on the same Wi-Fi network or close together with Bluetooth on. Friends join by scanning a QR code, opening an invite link or picking the room from a list. Bots can fill empty seats. Rooms work in the Android app only.
+- Players: 1 to 4. Duel on 2 phones, 2 players on 1 phone, training against a bot (3 levels), party games in a room of 2 to 4 phones or on one phone against 1 to 3 bots.
+- Tournament organiser: up to 16 players, knockout (optional 3rd-place match) or everyone against everyone. The bracket stays on one phone and results are entered by hand.
+- Emotes: four faces (laughing, angry, scared, cool) to taunt during matches.
+- Internet: not needed. In a duel the two phones connect directly over Bluetooth / Wi-Fi Direct; rooms use the same Wi-Fi network (no internet required) or Bluetooth.
+- Not included: there is no online play or matchmaking, no leaderboard and no cross-platform play.
+- Price: free. No ads, no in-app purchases, no accounts, no data collected.
+- Size and requirements: download under 10 MB. Android 7.0 or newer. PC and browser versions are in the works and not published yet.
+- Duel controls: tilt the phone to move (or use the on-screen joystick), tap to cast, hold to charge a special spell, parry with a ward, dash. Whoever loses a round picks 1 of 3 powers (12 powers in total). Best of 5 rounds.
+- Magic Wish: type any words and the game turns them into the rules of the duel; both players start with the same powers and the same words always give the same rules.
+- Characters: Aurora (ice lance), Ignis (fireball), Zombie (toxic shards), Nyx (chasing shadow), Professor (bouncing book).
+- Custom characters: any picture (for example one made with an image AI) is converted into an animated pixel-art character with its own name, spell and spell colour, and is shown on the opponent's phone in a duel. Free skins can be downloaded from the skins page.
 - Languages (15): Portuguese, English, Spanish, French, German, Italian, Indonesian, Russian, Ukrainian, Turkish, Polish, Vietnamese, Chinese, Japanese, Korean.
-- Privacy: no data collection, no servers; settings and match history stay on the device.
+- Privacy: no data collection, no servers; settings and match history stay on the device; rooms and invites only work between phones close by.
+
+## Frequently asked questions
+
+Q: Does it work without internet or Wi-Fi?
+A: Yes. In a duel, the two phones connect directly over Bluetooth or Wi-Fi Direct, with no internet and no Wi-Fi network. In a room of 2 to 4 phones, they need the same Wi-Fi network (it does not need internet) or to be close together with Bluetooth on.
+
+Q: Is it really free? Are there ads?
+A: Yes, it is free. There are no ads and no in-app purchases, and it does not need an account.
+
+Q: How big is the download?
+A: Under 10 MB. It needs Android 7.0 or newer.
+
+Q: How do I play with 3 or 4 friends?
+A: Open Party and tap Room: your phone creates the room and acts as the server. Your friends join with the QR code, the invite link or the room list. A room holds 2 to 4 phones on the same Wi-Fi network, or close together with Bluetooth on.
+
+Q: How do QR code and link invites work?
+A: Whoever creates the room sees the room code and a QR code. A friend scans it with the phone camera or opens the invite link you sent, and Magic Duel opens in that room. It only works between phones on the same Wi-Fi or close together with Bluetooth on.
+
+Q: How do I connect two phones for a duel?
+A: Install it on both, open Duel, one creates the room and the other joins. Lay the phones facing each other: the spell leaves one screen and enters the other.
+
+Q: Can two people play on one phone?
+A: Yes. In 2 player mode the phone lies on the table in portrait, one player at each end. Hot Potato is also for 2 players on one phone.
+
+Q: Can I play alone?
+A: Yes. In training you play a bot on three levels, and the party games run on one phone against 1 to 3 bots. In a room, bots can also fill the empty seats.
+
+Q: What are the Party menu and the wheel?
+A: Party is the menu with the eight games: Duel, Hot Potato, Maze, Pass the Bomb, Floor Fall, Statues, Football and Race. The wheel picks the next one. The Maze also has a maze of the day, the same for everyone that day.
+
+Q: What is the tournament organiser?
+A: A screen to run a tournament of up to 16 players, as a knockout (with an optional 3rd-place match) or everyone against everyone. The bracket stays on one phone and you enter each match result by hand.
+
+Q: Can I make my own character?
+A: Yes. On the character screen, tap the “+”, name it, choose its spell and import any picture. The game turns it into pixel art and animates it. The ready-made prompt is on this page, and the skins page has free skins to download.
+
+Q: What is the Magic Wish?
+A: An option where you type any words, like “wind dragon”, and the game turns them into the rules of the duel: both players start with the same powers. The same words always give the same rules.
+
+Q: Which phones does it run on?
+A: Android 7.0 or newer. Rooms for 2 to 4 phones work in the Android app. PC and browser versions are on the way.
+
+Q: Which languages does it have?
+A: 15: Portuguese, English, Spanish, French, German, Italian, Indonesian, Russian, Ukrainian, Turkish, Polish, Vietnamese, Chinese, Japanese and Korean.
+
+Q: Does the game collect my data?
+A: No. There are no accounts or servers: settings and match history stay on your device, and rooms and invites only work between phones that are close by.
 
 ## Pages
 
-- [Magic Duel (English)](https://robertfabio.github.io/magic-duel/en/): what the game is, how to play, how to create a character, FAQ
+- [Magic Duel (English)](https://robertfabio.github.io/magic-duel/en/): what the game is, the party games, how to play, how to create a character, FAQ
 - [Magic Duel (Português)](https://robertfabio.github.io/magic-duel/): página principal em português
+- [Party games](https://robertfabio.github.io/magic-duel/en/#festa): the eight games, rooms for 2 to 4 phones, tournament, screenshots
 - [Free skins catalog](https://robertfabio.github.io/magic-duel/en/skins.html): 24 downloadable sprite sheets (10 frames of 16x28, 1x to 4x PNG, CC0)
-- [FAQ](https://robertfabio.github.io/magic-duel/en/#faq): internet, ads, two phones, one phone, custom characters, devices, languages, data
+- [Browser demo](https://robertfabio.github.io/magic-duel/play/): the same Java build of the game running in the browser (TeaVM), for a quick try
+- [FAQ](https://robertfabio.github.io/magic-duel/en/#faq): internet, ads, download size, playing with 3 or 4 friends, QR and link invites, two phones, one phone, solo and bots, Party menu, tournament, custom characters and skins, Magic Wish, devices, languages, data
 - [Create your own character](https://robertfabio.github.io/magic-duel/en/#create): 3 steps and the ready-made AI prompt
 - [Press kit](https://robertfabio.github.io/magic-duel/press.html): facts, images, credits and licences
 - [Privacy policy](https://robertfabio.github.io/magic-duel/privacy.html)

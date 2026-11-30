@@ -1,0 +1,1752 @@
+game.png
+size: 1024,1024
+format: RGBA8888
+filter: Nearest,Nearest
+repeat: none
+aurora_hit
+  bounds: 526,383,16,28
+  index: 0
+aurora_idle
+  bounds: 545,383,16,28
+  index: 0
+aurora_idle
+  bounds: 564,383,16,28
+  index: 1
+aurora_idle
+  bounds: 583,383,16,28
+  index: 2
+aurora_idle
+  bounds: 602,383,16,28
+  index: 3
+aurora_run
+  bounds: 621,383,16,28
+  index: 0
+aurora_run
+  bounds: 640,383,16,28
+  index: 1
+aurora_run
+  bounds: 659,383,16,28
+  index: 2
+aurora_run
+  bounds: 678,383,16,28
+  index: 3
+ball
+  bounds: 827,556,12,12
+  index: 0
+ball
+  bounds: 842,556,12,12
+  index: 1
+ball
+  bounds: 857,556,12,12
+  index: 2
+ball
+  bounds: 872,556,12,12
+  index: 3
+ball
+  bounds: 887,556,12,12
+  index: 4
+ball
+  bounds: 902,556,12,12
+  index: 5
+ball
+  bounds: 917,556,12,12
+  index: 6
+ball
+  bounds: 932,556,12,12
+  index: 7
+banner_blue
+  bounds: 107,497,16,16
+  index: -1
+banner_green
+  bounds: 126,497,16,16
+  index: -1
+banner_red
+  bounds: 145,497,16,16
+  index: -1
+banner_yellow
+  bounds: 164,497,16,16
+  index: -1
+bomb
+  bounds: 772,474,18,18
+  index: 0
+bomb
+  bounds: 793,474,18,18
+  index: 1
+bomb
+  bounds: 814,474,18,18
+  index: 2
+bomb_white
+  bounds: 835,474,18,18
+  index: 0
+bomb_white
+  bounds: 856,474,18,18
+  index: 1
+bomb_white
+  bounds: 877,474,18,18
+  index: 2
+button
+  bounds: 971,447,24,20
+  split: 5,5,6,7
+  index: -1
+button_down
+  bounds: 998,447,24,20
+  split: 5,5,6,7
+  index: -1
+button_white
+  bounds: 1,474,24,20
+  split: 5,5,6,7
+  index: -1
+button_white_down
+  bounds: 28,474,24,20
+  split: 5,5,6,7
+  index: -1
+card
+  bounds: 161,258,32,44
+  split: 8,8,10,10
+  index: -1
+card_glow
+  bounds: 103,258,36,48
+  split: 10,10,12,12
+  index: -1
+cart_rot
+  bounds: 386,309,32,32
+  index: 0
+cart_rot
+  bounds: 421,309,32,32
+  index: 1
+cart_rot
+  bounds: 666,309,32,32
+  index: 2
+cart_rot
+  bounds: 701,309,32,32
+  index: 3
+cart_rot
+  bounds: 736,309,32,32
+  index: 4
+cart_rot
+  bounds: 771,309,32,32
+  index: 5
+cart_rot
+  bounds: 806,309,32,32
+  index: 6
+cart_rot
+  bounds: 841,309,32,32
+  index: 7
+cart_rot
+  bounds: 876,309,32,32
+  index: 8
+cart_rot
+  bounds: 911,309,32,32
+  index: 9
+cart_rot
+  bounds: 456,309,32,32
+  index: 10
+cart_rot
+  bounds: 491,309,32,32
+  index: 11
+cart_rot
+  bounds: 526,309,32,32
+  index: 12
+cart_rot
+  bounds: 561,309,32,32
+  index: 13
+cart_rot
+  bounds: 596,309,32,32
+  index: 14
+cart_rot
+  bounds: 631,309,32,32
+  index: 15
+cart_tint
+  bounds: 495,348,30,30
+  index: 0
+cart_tint
+  bounds: 528,348,30,30
+  index: 1
+cart_tint
+  bounds: 759,348,30,30
+  index: 2
+cart_tint
+  bounds: 792,348,30,30
+  index: 3
+cart_tint
+  bounds: 825,348,30,30
+  index: 4
+cart_tint
+  bounds: 858,348,30,30
+  index: 5
+cart_tint
+  bounds: 891,348,30,30
+  index: 6
+cart_tint
+  bounds: 924,348,30,30
+  index: 7
+cart_tint
+  bounds: 957,348,30,30
+  index: 8
+cart_tint
+  bounds: 990,348,30,30
+  index: 9
+cart_tint
+  bounds: 561,348,30,30
+  index: 10
+cart_tint
+  bounds: 594,348,30,30
+  index: 11
+cart_tint
+  bounds: 627,348,30,30
+  index: 12
+cart_tint
+  bounds: 660,348,30,30
+  index: 13
+cart_tint
+  bounds: 693,348,30,30
+  index: 14
+cart_tint
+  bounds: 726,348,30,30
+  index: 15
+column
+  bounds: 142,258,16,48
+  index: -1
+crate
+  bounds: 514,447,16,24
+  index: -1
+edge_down
+  bounds: 183,497,16,16
+  index: -1
+el_fire
+  bounds: 202,497,16,16
+  index: 0
+el_fire
+  bounds: 221,497,16,16
+  index: 1
+el_fire_fall
+  bounds: 362,416,24,24
+  index: 0
+el_fire_fall
+  bounds: 389,416,24,24
+  index: 1
+el_fire_fall
+  bounds: 416,416,24,24
+  index: 2
+el_fire_fall
+  bounds: 443,416,24,24
+  index: 3
+el_fire_fall
+  bounds: 470,416,24,24
+  index: 4
+el_fire_fall
+  bounds: 497,416,24,24
+  index: 5
+el_ice
+  bounds: 240,497,16,16
+  index: 0
+el_ice
+  bounds: 259,497,16,16
+  index: 1
+el_ice_fall
+  bounds: 524,416,24,24
+  index: 0
+el_ice_fall
+  bounds: 551,416,24,24
+  index: 1
+el_ice_fall
+  bounds: 578,416,24,24
+  index: 2
+el_ice_fall
+  bounds: 605,416,24,24
+  index: 3
+el_ice_fall
+  bounds: 632,416,24,24
+  index: 4
+el_ice_fall
+  bounds: 659,416,24,24
+  index: 5
+el_icon
+  bounds: 604,556,19,13
+  index: 0
+el_icon
+  bounds: 626,556,14,13
+  index: 1
+el_icon
+  bounds: 560,556,13,14
+  index: 2
+el_icon
+  bounds: 643,556,14,13
+  index: 3
+el_shadow
+  bounds: 278,497,16,16
+  index: 0
+el_shadow
+  bounds: 297,497,16,16
+  index: 1
+el_shadow_fall
+  bounds: 686,416,24,24
+  index: 0
+el_shadow_fall
+  bounds: 713,416,24,24
+  index: 1
+el_shadow_fall
+  bounds: 740,416,24,24
+  index: 2
+el_shadow_fall
+  bounds: 767,416,24,24
+  index: 3
+el_shadow_fall
+  bounds: 794,416,24,24
+  index: 4
+el_shadow_fall
+  bounds: 821,416,24,24
+  index: 5
+el_toxic
+  bounds: 316,497,16,16
+  index: 0
+el_toxic
+  bounds: 335,497,16,16
+  index: 1
+el_toxic_fall
+  bounds: 848,416,24,24
+  index: 0
+el_toxic_fall
+  bounds: 875,416,24,24
+  index: 1
+el_toxic_fall
+  bounds: 902,416,24,24
+  index: 2
+el_toxic_fall
+  bounds: 929,416,24,24
+  index: 3
+el_toxic_fall
+  bounds: 956,416,24,24
+  index: 4
+el_toxic_fall
+  bounds: 983,416,24,24
+  index: 5
+emote
+  bounds: 305,556,14,14
+  index: 0
+emote
+  bounds: 322,556,14,14
+  index: 1
+emote
+  bounds: 339,556,14,14
+  index: 2
+emote
+  bounds: 356,556,14,14
+  index: 3
+eye
+  bounds: 607,474,30,18
+  index: 0
+eye
+  bounds: 640,474,30,18
+  index: 1
+eye
+  bounds: 673,474,30,18
+  index: 2
+eye
+  bounds: 706,474,30,18
+  index: 3
+eye
+  bounds: 739,474,30,18
+  index: 4
+flask_blue
+  bounds: 354,497,16,16
+  index: -1
+flask_green
+  bounds: 373,497,16,16
+  index: -1
+flask_red
+  bounds: 392,497,16,16
+  index: -1
+flask_yellow
+  bounds: 411,497,16,16
+  index: -1
+floor
+  bounds: 430,497,16,16
+  index: 0
+floor
+  bounds: 449,497,16,16
+  index: 1
+floor
+  bounds: 468,497,16,16
+  index: 2
+floor
+  bounds: 487,497,16,16
+  index: 3
+floor
+  bounds: 506,497,16,16
+  index: 4
+floor
+  bounds: 525,497,16,16
+  index: 5
+floor
+  bounds: 544,497,16,16
+  index: 6
+floor
+  bounds: 563,497,16,16
+  index: 7
+floor_spikes
+  bounds: 582,497,16,16
+  index: 0
+floor_spikes
+  bounds: 601,497,16,16
+  index: 1
+floor_spikes
+  bounds: 620,497,16,16
+  index: 2
+floor_spikes
+  bounds: 639,497,16,16
+  index: 3
+fountain_basin_blue
+  bounds: 658,497,16,16
+  index: 0
+fountain_basin_blue
+  bounds: 677,497,16,16
+  index: 1
+fountain_basin_blue
+  bounds: 696,497,16,16
+  index: 2
+fountain_basin_red
+  bounds: 715,497,16,16
+  index: 0
+fountain_basin_red
+  bounds: 734,497,16,16
+  index: 1
+fountain_basin_red
+  bounds: 753,497,16,16
+  index: 2
+fountain_mid_blue
+  bounds: 772,497,16,16
+  index: 0
+fountain_mid_blue
+  bounds: 791,497,16,16
+  index: 1
+fountain_mid_blue
+  bounds: 810,497,16,16
+  index: 2
+fountain_mid_red
+  bounds: 829,497,16,16
+  index: 0
+fountain_mid_red
+  bounds: 848,497,16,16
+  index: 1
+fountain_mid_red
+  bounds: 867,497,16,16
+  index: 2
+fountain_top
+  bounds: 886,497,16,16
+  index: -1
+fx_baby
+  bounds: 373,556,14,14
+  index: 0
+fx_baby
+  bounds: 390,556,14,14
+  index: 1
+fx_baby
+  bounds: 407,556,14,14
+  index: 2
+fx_baby
+  bounds: 424,556,14,14
+  index: 3
+fx_beam
+  bounds: 482,348,10,32
+  index: -1
+fx_book
+  bounds: 660,556,14,12
+  index: 0
+fx_book
+  bounds: 677,556,14,12
+  index: 1
+fx_book
+  bounds: 694,556,14,12
+  index: 2
+fx_book
+  bounds: 711,556,14,12
+  index: 3
+fx_boom
+  bounds: 132,1,64,64
+  index: 0
+fx_boom
+  bounds: 199,1,64,64
+  index: 1
+fx_boom
+  bounds: 266,1,64,64
+  index: 2
+fx_boom
+  bounds: 333,1,64,64
+  index: 3
+fx_boom
+  bounds: 400,1,64,64
+  index: 4
+fx_boom
+  bounds: 467,1,64,64
+  index: 5
+fx_boom
+  bounds: 534,1,64,64
+  index: 6
+fx_boom
+  bounds: 601,1,64,64
+  index: 7
+fx_burst
+  bounds: 1,447,24,24
+  index: 0
+fx_burst
+  bounds: 28,447,24,24
+  index: 1
+fx_burst
+  bounds: 55,447,24,24
+  index: 2
+fx_burst
+  bounds: 82,447,24,24
+  index: 3
+fx_burst
+  bounds: 109,447,24,24
+  index: 4
+fx_burst
+  bounds: 136,447,24,24
+  index: 5
+fx_chalk
+  bounds: 544,575,3,3
+  index: 0
+fx_chalk
+  bounds: 550,575,3,3
+  index: 1
+fx_chalk
+  bounds: 556,575,3,3
+  index: 2
+fx_dust
+  bounds: 947,556,12,12
+  index: 0
+fx_dust
+  bounds: 962,556,12,12
+  index: 1
+fx_dust
+  bounds: 977,556,12,12
+  index: 2
+fx_dust
+  bounds: 992,556,12,12
+  index: 3
+fx_firefly
+  bounds: 483,575,5,5
+  index: 0
+fx_firefly
+  bounds: 491,575,5,5
+  index: 1
+fx_firefly
+  bounds: 499,575,5,5
+  index: 2
+fx_fuse
+  bounds: 334,575,7,7
+  index: 0
+fx_fuse
+  bounds: 344,575,7,7
+  index: 1
+fx_fuse
+  bounds: 354,575,7,7
+  index: 2
+fx_fuse
+  bounds: 364,575,7,7
+  index: 3
+fx_heat
+  bounds: 162,575,8,12
+  index: 0
+fx_heat
+  bounds: 173,575,8,12
+  index: 1
+fx_heat
+  bounds: 184,575,8,12
+  index: 2
+fx_heat
+  bounds: 195,575,8,12
+  index: 3
+fx_hit
+  bounds: 946,309,32,32
+  index: 0
+fx_hit
+  bounds: 981,309,32,32
+  index: 1
+fx_hit
+  bounds: 1,348,32,32
+  index: 2
+fx_hit
+  bounds: 36,348,32,32
+  index: 3
+fx_hit
+  bounds: 71,348,32,32
+  index: 4
+fx_hit
+  bounds: 106,348,32,32
+  index: 5
+fx_light
+  bounds: 1,1,128,128
+  index: -1
+fx_orb
+  bounds: 266,575,8,8
+  index: 0
+fx_orb
+  bounds: 277,575,8,8
+  index: 1
+fx_orb
+  bounds: 288,575,8,8
+  index: 2
+fx_orb
+  bounds: 299,575,8,8
+  index: 3
+fx_orb_big
+  bounds: 441,556,14,14
+  index: 0
+fx_orb_big
+  bounds: 458,556,14,14
+  index: 1
+fx_orb_big
+  bounds: 475,556,14,14
+  index: 2
+fx_orb_big
+  bounds: 492,556,14,14
+  index: 3
+fx_pass
+  bounds: 141,348,32,32
+  index: 0
+fx_pass
+  bounds: 176,348,32,32
+  index: 1
+fx_pass
+  bounds: 211,348,32,32
+  index: 2
+fx_pass
+  bounds: 246,348,32,32
+  index: 3
+fx_pass
+  bounds: 281,348,32,32
+  index: 4
+fx_pass
+  bounds: 316,348,32,32
+  index: 5
+fx_pixel
+  bounds: 568,575,2,2
+  index: -1
+fx_ring
+  bounds: 247,383,28,28
+  index: 0
+fx_ring
+  bounds: 278,383,28,28
+  index: 1
+fx_ring
+  bounds: 309,383,28,28
+  index: 2
+fx_ring
+  bounds: 340,383,28,28
+  index: 3
+fx_slap
+  bounds: 371,383,28,28
+  index: 0
+fx_slap
+  bounds: 402,383,28,28
+  index: 1
+fx_slap
+  bounds: 433,383,28,28
+  index: 2
+fx_slap
+  bounds: 464,383,28,28
+  index: 3
+fx_slap
+  bounds: 495,383,28,28
+  index: 4
+fx_slash
+  bounds: 668,1,64,64
+  index: 0
+fx_slash
+  bounds: 735,1,64,64
+  index: 1
+fx_slash
+  bounds: 802,1,64,64
+  index: 2
+fx_slash
+  bounds: 869,1,64,64
+  index: 3
+fx_slash
+  bounds: 936,1,64,64
+  index: 4
+fx_slash
+  bounds: 1,132,64,64
+  index: 5
+fx_slash
+  bounds: 68,132,64,64
+  index: 6
+fx_slash
+  bounds: 135,132,64,64
+  index: 7
+fx_smoke
+  bounds: 1007,556,12,12
+  index: 0
+fx_smoke
+  bounds: 1,575,12,12
+  index: 1
+fx_smoke
+  bounds: 16,575,12,12
+  index: 2
+fx_smoke
+  bounds: 31,575,12,12
+  index: 3
+fx_spark
+  bounds: 374,575,7,7
+  index: 0
+fx_spark
+  bounds: 384,575,7,7
+  index: 1
+fx_spark
+  bounds: 394,575,7,7
+  index: 2
+fx_spark
+  bounds: 404,575,7,7
+  index: 3
+fx_swing
+  bounds: 862,199,48,48
+  index: 0
+fx_swing
+  bounds: 913,199,48,48
+  index: 1
+fx_swing
+  bounds: 964,199,48,48
+  index: 2
+fx_swing
+  bounds: 1,258,48,48
+  index: 3
+ghost
+  bounds: 887,447,18,22
+  index: 0
+ghost
+  bounds: 908,447,18,22
+  index: 1
+ghost
+  bounds: 929,447,18,22
+  index: 2
+ghost
+  bounds: 950,447,18,22
+  index: 3
+goal_net
+  bounds: 905,497,16,16
+  index: -1
+grok_hit
+  bounds: 697,383,16,28
+  index: 0
+grok_idle
+  bounds: 716,383,16,28
+  index: 0
+grok_idle
+  bounds: 735,383,16,28
+  index: 1
+grok_idle
+  bounds: 754,383,16,28
+  index: 2
+grok_idle
+  bounds: 773,383,16,28
+  index: 3
+grok_run
+  bounds: 792,383,16,28
+  index: 0
+grok_run
+  bounds: 811,383,16,28
+  index: 1
+grok_run
+  bounds: 830,383,16,28
+  index: 2
+grok_run
+  bounds: 849,383,16,28
+  index: 3
+heart_empty
+  bounds: 779,556,13,12
+  index: -1
+heart_full
+  bounds: 795,556,13,12
+  index: -1
+heart_half
+  bounds: 811,556,13,12
+  index: -1
+hedge_edge
+  bounds: 924,497,16,16
+  index: 0
+hedge_edge
+  bounds: 943,497,16,16
+  index: 1
+hedge_edge
+  bounds: 962,497,16,16
+  index: 2
+hedge_edge
+  bounds: 981,497,16,16
+  index: 3
+hedge_shadow
+  bounds: 464,575,16,5
+  index: -1
+hedge_top
+  bounds: 1000,497,16,16
+  index: 0
+hedge_top
+  bounds: 1,518,16,16
+  index: 1
+hedge_top
+  bounds: 20,518,16,16
+  index: 2
+hedge_top
+  bounds: 39,518,16,16
+  index: 3
+icon_dash
+  bounds: 15,497,16,17
+  index: -1
+icon_fire
+  bounds: 34,497,16,17
+  index: -1
+icon_sprint
+  bounds: 58,518,16,16
+  index: -1
+icon_swing
+  bounds: 77,518,16,16
+  index: -1
+icon_tilt
+  bounds: 96,518,16,16
+  index: -1
+icon_ward
+  bounds: 53,497,16,17
+  index: -1
+ignis_hit
+  bounds: 868,383,16,28
+  index: 0
+ignis_idle
+  bounds: 887,383,16,28
+  index: 0
+ignis_idle
+  bounds: 906,383,16,28
+  index: 1
+ignis_idle
+  bounds: 925,383,16,28
+  index: 2
+ignis_idle
+  bounds: 944,383,16,28
+  index: 3
+ignis_run
+  bounds: 963,383,16,28
+  index: 0
+ignis_run
+  bounds: 982,383,16,28
+  index: 1
+ignis_run
+  bounds: 1001,383,16,28
+  index: 2
+ignis_run
+  bounds: 1,416,16,28
+  index: 3
+joystick_base
+  bounds: 52,258,48,48
+  index: -1
+joystick_knob
+  bounds: 837,447,22,22
+  index: -1
+kart_box
+  bounds: 898,474,18,18
+  index: 0
+kart_box
+  bounds: 919,474,18,18
+  index: 1
+kart_box
+  bounds: 940,474,18,18
+  index: 2
+kart_box
+  bounds: 961,474,18,18
+  index: 3
+kart_item
+  bounds: 982,474,18,18
+  index: 0
+kart_item
+  bounds: 1003,474,18,18
+  index: 1
+kart_item
+  bounds: 115,518,16,16
+  index: 2
+kart_oil
+  bounds: 134,518,16,16
+  index: 0
+kart_oil
+  bounds: 153,518,16,16
+  index: 1
+kart_pad
+  bounds: 172,518,16,16
+  index: 0
+kart_pad
+  bounds: 191,518,16,16
+  index: 1
+kart_pad
+  bounds: 210,518,16,16
+  index: 2
+kart_pad
+  bounds: 229,518,16,16
+  index: 3
+kart_rough
+  bounds: 248,518,16,16
+  index: 0
+kart_rough
+  bounds: 267,518,16,16
+  index: 1
+leaf_decal
+  bounds: 523,575,4,4
+  index: 0
+leaf_decal
+  bounds: 530,575,4,4
+  index: 1
+leaf_decal
+  bounds: 537,575,4,3
+  index: 2
+leaf_decal
+  bounds: 562,575,3,3
+  index: 3
+marker_carrier
+  bounds: 106,575,11,12
+  index: 0
+marker_carrier
+  bounds: 120,575,11,12
+  index: 1
+marker_carrier
+  bounds: 134,575,11,12
+  index: 2
+marker_carrier
+  bounds: 148,575,11,12
+  index: 3
+marker_enemy
+  bounds: 450,575,11,6
+  index: -1
+marker_incoming
+  bounds: 310,575,9,7
+  index: 0
+marker_incoming
+  bounds: 322,575,9,7
+  index: 1
+mode_icon
+  bounds: 163,447,24,24
+  index: 0
+mode_icon
+  bounds: 190,447,24,24
+  index: 1
+mode_icon
+  bounds: 217,447,24,24
+  index: 2
+mode_icon
+  bounds: 244,447,24,24
+  index: 3
+mode_icon
+  bounds: 271,447,24,24
+  index: 4
+mode_icon
+  bounds: 298,447,24,24
+  index: 5
+mode_icon
+  bounds: 325,447,24,24
+  index: 6
+mode_icon
+  bounds: 352,447,24,24
+  index: 7
+mode_icon
+  bounds: 379,447,24,24
+  index: 8
+mon_big_demon_idle
+  bounds: 538,258,32,36
+  index: 0
+mon_big_demon_idle
+  bounds: 573,258,32,36
+  index: 1
+mon_big_demon_idle
+  bounds: 608,258,32,36
+  index: 2
+mon_big_demon_idle
+  bounds: 643,258,32,36
+  index: 3
+mon_big_demon_run
+  bounds: 678,258,32,36
+  index: 0
+mon_big_demon_run
+  bounds: 713,258,32,36
+  index: 1
+mon_big_demon_run
+  bounds: 748,258,32,36
+  index: 2
+mon_big_demon_run
+  bounds: 783,258,32,36
+  index: 3
+mon_big_zombie_idle
+  bounds: 818,258,32,36
+  index: 0
+mon_big_zombie_idle
+  bounds: 853,258,32,36
+  index: 1
+mon_big_zombie_idle
+  bounds: 888,258,32,36
+  index: 2
+mon_big_zombie_idle
+  bounds: 923,258,32,36
+  index: 3
+mon_big_zombie_run
+  bounds: 958,258,32,36
+  index: 0
+mon_big_zombie_run
+  bounds: 1,309,32,36
+  index: 1
+mon_big_zombie_run
+  bounds: 36,309,32,36
+  index: 2
+mon_big_zombie_run
+  bounds: 71,309,32,36
+  index: 3
+mon_chort_idle
+  bounds: 533,447,16,23
+  index: 0
+mon_chort_idle
+  bounds: 552,447,16,23
+  index: 1
+mon_chort_idle
+  bounds: 571,447,16,23
+  index: 2
+mon_chort_idle
+  bounds: 590,447,16,23
+  index: 3
+mon_chort_run
+  bounds: 609,447,16,23
+  index: 0
+mon_chort_run
+  bounds: 628,447,16,23
+  index: 1
+mon_chort_run
+  bounds: 647,447,16,23
+  index: 2
+mon_chort_run
+  bounds: 666,447,16,23
+  index: 3
+mon_goblin_idle
+  bounds: 286,518,16,16
+  index: 0
+mon_goblin_idle
+  bounds: 305,518,16,16
+  index: 1
+mon_goblin_idle
+  bounds: 324,518,16,16
+  index: 2
+mon_goblin_idle
+  bounds: 343,518,16,16
+  index: 3
+mon_goblin_run
+  bounds: 362,518,16,16
+  index: 0
+mon_goblin_run
+  bounds: 381,518,16,16
+  index: 1
+mon_goblin_run
+  bounds: 400,518,16,16
+  index: 2
+mon_goblin_run
+  bounds: 419,518,16,16
+  index: 3
+mon_imp_idle
+  bounds: 438,518,16,16
+  index: 0
+mon_imp_idle
+  bounds: 457,518,16,16
+  index: 1
+mon_imp_idle
+  bounds: 476,518,16,16
+  index: 2
+mon_imp_idle
+  bounds: 495,518,16,16
+  index: 3
+mon_imp_run
+  bounds: 514,518,16,16
+  index: 0
+mon_imp_run
+  bounds: 533,518,16,16
+  index: 1
+mon_imp_run
+  bounds: 552,518,16,16
+  index: 2
+mon_imp_run
+  bounds: 571,518,16,16
+  index: 3
+mon_muddy_idle
+  bounds: 590,518,16,16
+  index: 0
+mon_muddy_idle
+  bounds: 609,518,16,16
+  index: 1
+mon_muddy_idle
+  bounds: 628,518,16,16
+  index: 2
+mon_muddy_idle
+  bounds: 647,518,16,16
+  index: 3
+mon_ogre_idle
+  bounds: 106,309,32,36
+  index: 0
+mon_ogre_idle
+  bounds: 141,309,32,36
+  index: 1
+mon_ogre_idle
+  bounds: 176,309,32,36
+  index: 2
+mon_ogre_idle
+  bounds: 211,309,32,36
+  index: 3
+mon_ogre_run
+  bounds: 246,309,32,36
+  index: 0
+mon_ogre_run
+  bounds: 281,309,32,36
+  index: 1
+mon_ogre_run
+  bounds: 316,309,32,36
+  index: 2
+mon_ogre_run
+  bounds: 351,309,32,36
+  index: 3
+mon_pumpkin_dude_idle
+  bounds: 685,447,16,23
+  index: 0
+mon_pumpkin_dude_idle
+  bounds: 704,447,16,23
+  index: 1
+mon_pumpkin_dude_idle
+  bounds: 723,447,16,23
+  index: 2
+mon_pumpkin_dude_idle
+  bounds: 742,447,16,23
+  index: 3
+mon_pumpkin_dude_run
+  bounds: 761,447,16,23
+  index: 0
+mon_pumpkin_dude_run
+  bounds: 780,447,16,23
+  index: 1
+mon_pumpkin_dude_run
+  bounds: 799,447,16,23
+  index: 2
+mon_pumpkin_dude_run
+  bounds: 818,447,16,23
+  index: 3
+mon_skelet_idle
+  bounds: 666,518,16,16
+  index: 0
+mon_skelet_idle
+  bounds: 685,518,16,16
+  index: 1
+mon_skelet_idle
+  bounds: 704,518,16,16
+  index: 2
+mon_skelet_idle
+  bounds: 723,518,16,16
+  index: 3
+mon_skelet_run
+  bounds: 742,518,16,16
+  index: 0
+mon_skelet_run
+  bounds: 761,518,16,16
+  index: 1
+mon_skelet_run
+  bounds: 780,518,16,16
+  index: 2
+mon_skelet_run
+  bounds: 799,518,16,16
+  index: 3
+mon_swampy_idle
+  bounds: 818,518,16,16
+  index: 0
+mon_swampy_idle
+  bounds: 837,518,16,16
+  index: 1
+mon_swampy_idle
+  bounds: 856,518,16,16
+  index: 2
+mon_swampy_idle
+  bounds: 875,518,16,16
+  index: 3
+mon_tiny_zombie_idle
+  bounds: 894,518,16,16
+  index: 0
+mon_tiny_zombie_idle
+  bounds: 913,518,16,16
+  index: 1
+mon_tiny_zombie_idle
+  bounds: 932,518,16,16
+  index: 2
+mon_tiny_zombie_idle
+  bounds: 951,518,16,16
+  index: 3
+mon_tiny_zombie_run
+  bounds: 970,518,16,16
+  index: 0
+mon_tiny_zombie_run
+  bounds: 989,518,16,16
+  index: 1
+mon_tiny_zombie_run
+  bounds: 1,537,16,16
+  index: 2
+mon_tiny_zombie_run
+  bounds: 20,537,16,16
+  index: 3
+mz_camp
+  bounds: 39,537,16,16
+  index: 0
+mz_camp
+  bounds: 58,537,16,16
+  index: 1
+mz_camp
+  bounds: 77,537,16,16
+  index: 2
+mz_camp
+  bounds: 96,537,16,16
+  index: 3
+mz_chest
+  bounds: 115,537,16,16
+  index: 0
+mz_chest
+  bounds: 134,537,16,16
+  index: 1
+mz_chest
+  bounds: 153,537,16,16
+  index: 2
+mz_coin
+  bounds: 414,575,6,7
+  index: 0
+mz_coin
+  bounds: 423,575,6,7
+  index: 1
+mz_coin
+  bounds: 432,575,6,7
+  index: 2
+mz_coin
+  bounds: 441,575,6,7
+  index: 3
+mz_crow
+  bounds: 206,575,12,10
+  index: 0
+mz_crow
+  bounds: 221,575,12,10
+  index: 1
+mz_crow
+  bounds: 236,575,12,10
+  index: 2
+mz_crow
+  bounds: 251,575,12,10
+  index: 3
+mz_door_closed
+  bounds: 351,348,32,32
+  index: -1
+mz_door_frame_left
+  bounds: 444,348,16,32
+  index: -1
+mz_door_frame_right
+  bounds: 463,348,16,32
+  index: -1
+mz_door_frame_top
+  bounds: 72,497,32,16
+  index: -1
+mz_door_open
+  bounds: 386,348,32,32
+  index: -1
+mz_finish
+  bounds: 172,537,16,16
+  index: 0
+mz_finish
+  bounds: 191,537,16,16
+  index: 1
+mz_floor
+  bounds: 210,537,16,16
+  index: 0
+mz_floor
+  bounds: 229,537,16,16
+  index: 1
+mz_floor
+  bounds: 248,537,16,16
+  index: 2
+mz_floor
+  bounds: 267,537,16,16
+  index: 3
+mz_floor
+  bounds: 286,537,16,16
+  index: 4
+mz_floor
+  bounds: 305,537,16,16
+  index: 5
+mz_floor
+  bounds: 324,537,16,16
+  index: 6
+mz_floor
+  bounds: 343,537,16,16
+  index: 7
+mz_fountain
+  bounds: 99,383,34,28
+  index: 0
+mz_fountain
+  bounds: 136,383,34,28
+  index: 1
+mz_fountain
+  bounds: 173,383,34,28
+  index: 2
+mz_fountain
+  bounds: 210,383,34,28
+  index: 3
+mz_gate
+  bounds: 650,199,50,52
+  index: 0
+mz_gate
+  bounds: 703,199,50,52
+  index: 1
+mz_gate
+  bounds: 756,199,50,52
+  index: 2
+mz_gate
+  bounds: 809,199,50,52
+  index: 3
+mz_goo
+  bounds: 362,537,16,16
+  index: -1
+mz_goo_base
+  bounds: 381,537,16,16
+  index: -1
+mz_hole
+  bounds: 400,537,16,16
+  index: -1
+mz_key
+  bounds: 592,556,9,14
+  index: -1
+mz_ladder
+  bounds: 419,537,16,16
+  index: -1
+mz_lamp
+  bounds: 39,383,12,30
+  index: 0
+mz_lamp
+  bounds: 54,383,12,30
+  index: 1
+mz_lamp
+  bounds: 69,383,12,30
+  index: 2
+mz_lamp
+  bounds: 84,383,12,30
+  index: 3
+mz_lever_left
+  bounds: 438,537,16,16
+  index: -1
+mz_lever_right
+  bounds: 457,537,16,16
+  index: -1
+mz_pumpkin
+  bounds: 728,556,14,12
+  index: 0
+mz_pumpkin
+  bounds: 745,556,14,12
+  index: 1
+mz_pumpkin
+  bounds: 762,556,14,12
+  index: 2
+mz_scarecrow
+  bounds: 421,348,20,32
+  index: -1
+mz_spikes
+  bounds: 476,537,16,16
+  index: 0
+mz_spikes
+  bounds: 495,537,16,16
+  index: 1
+mz_spikes
+  bounds: 514,537,16,16
+  index: 2
+mz_spikes
+  bounds: 533,537,16,16
+  index: 3
+mz_stairs
+  bounds: 552,537,16,16
+  index: -1
+mz_statue
+  bounds: 1,383,16,30
+  index: 0
+mz_statue
+  bounds: 20,383,16,30
+  index: 1
+mz_tomb
+  bounds: 509,556,14,14
+  index: 0
+mz_tomb
+  bounds: 526,556,14,14
+  index: 1
+mz_tomb
+  bounds: 543,556,14,14
+  index: 2
+mz_tree
+  bounds: 196,258,34,42
+  index: 0
+mz_tree
+  bounds: 233,258,34,42
+  index: 1
+mz_wall_hole
+  bounds: 571,537,16,16
+  index: 0
+mz_wall_hole
+  bounds: 590,537,16,16
+  index: 1
+nyx_hit
+  bounds: 20,416,16,28
+  index: 0
+nyx_idle
+  bounds: 39,416,16,28
+  index: 0
+nyx_idle
+  bounds: 58,416,16,28
+  index: 1
+nyx_idle
+  bounds: 77,416,16,28
+  index: 2
+nyx_idle
+  bounds: 96,416,16,28
+  index: 3
+nyx_run
+  bounds: 115,416,16,28
+  index: 0
+nyx_run
+  bounds: 134,416,16,28
+  index: 1
+nyx_run
+  bounds: 153,416,16,28
+  index: 2
+nyx_run
+  bounds: 172,416,16,28
+  index: 3
+panel
+  bounds: 406,447,24,24
+  split: 6,6,6,6
+  index: -1
+path
+  bounds: 609,537,16,16
+  index: 0
+path
+  bounds: 628,537,16,16
+  index: 1
+path
+  bounds: 647,537,16,16
+  index: 2
+path
+  bounds: 666,537,16,16
+  index: 3
+path
+  bounds: 685,537,16,16
+  index: 4
+path
+  bounds: 704,537,16,16
+  index: 5
+path
+  bounds: 723,537,16,16
+  index: 6
+path
+  bounds: 742,537,16,16
+  index: 7
+potato
+  bounds: 55,474,20,20
+  index: 0
+potato
+  bounds: 78,474,20,20
+  index: 1
+potato
+  bounds: 101,474,20,20
+  index: 2
+potato
+  bounds: 124,474,20,20
+  index: 3
+potato
+  bounds: 147,474,20,20
+  index: 4
+potato
+  bounds: 170,474,20,20
+  index: 5
+potato
+  bounds: 193,474,20,20
+  index: 6
+potato
+  bounds: 216,474,20,20
+  index: 7
+potato_cracks
+  bounds: 239,474,20,20
+  index: 0
+potato_cracks
+  bounds: 262,474,20,20
+  index: 1
+potato_cracks
+  bounds: 285,474,20,20
+  index: 2
+potato_cracks
+  bounds: 308,474,20,20
+  index: 3
+potato_cracks
+  bounds: 331,474,20,20
+  index: 4
+potato_cracks
+  bounds: 354,474,20,20
+  index: 5
+potato_cracks
+  bounds: 377,474,20,20
+  index: 6
+potato_cracks
+  bounds: 400,474,20,20
+  index: 7
+potato_white
+  bounds: 423,474,20,20
+  index: 0
+potato_white
+  bounds: 446,474,20,20
+  index: 1
+potato_white
+  bounds: 469,474,20,20
+  index: 2
+potato_white
+  bounds: 492,474,20,20
+  index: 3
+potato_white
+  bounds: 515,474,20,20
+  index: 4
+potato_white
+  bounds: 538,474,20,20
+  index: 5
+potato_white
+  bounds: 561,474,20,20
+  index: 6
+potato_white
+  bounds: 584,474,20,20
+  index: 7
+professor_hit
+  bounds: 191,416,16,28
+  index: 0
+professor_idle
+  bounds: 210,416,16,28
+  index: 0
+professor_idle
+  bounds: 229,416,16,28
+  index: 1
+professor_idle
+  bounds: 248,416,16,28
+  index: 2
+professor_idle
+  bounds: 267,416,16,28
+  index: 3
+professor_run
+  bounds: 286,416,16,28
+  index: 0
+professor_run
+  bounds: 305,416,16,28
+  index: 1
+professor_run
+  bounds: 324,416,16,28
+  index: 2
+professor_run
+  bounds: 343,416,16,28
+  index: 3
+racket
+  bounds: 1,497,11,18
+  index: -1
+racket_rot
+  bounds: 202,132,56,56
+  index: 0
+racket_rot
+  bounds: 261,132,56,56
+  index: 1
+racket_rot
+  bounds: 910,132,56,56
+  index: 2
+racket_rot
+  bounds: 237,199,56,56
+  index: 3
+racket_rot
+  bounds: 296,199,56,56
+  index: 4
+racket_rot
+  bounds: 355,199,56,56
+  index: 5
+racket_rot
+  bounds: 414,199,56,56
+  index: 6
+racket_rot
+  bounds: 473,199,56,56
+  index: 7
+racket_rot
+  bounds: 532,199,56,56
+  index: 8
+racket_rot
+  bounds: 591,199,56,56
+  index: 9
+racket_rot
+  bounds: 320,132,56,56
+  index: 10
+racket_rot
+  bounds: 379,132,56,56
+  index: 11
+racket_rot
+  bounds: 438,132,56,56
+  index: 12
+racket_rot
+  bounds: 497,132,56,56
+  index: 13
+racket_rot
+  bounds: 556,132,56,56
+  index: 14
+racket_rot
+  bounds: 615,132,56,56
+  index: 15
+racket_rot
+  bounds: 674,132,56,56
+  index: 16
+racket_rot
+  bounds: 733,132,56,56
+  index: 17
+racket_rot
+  bounds: 792,132,56,56
+  index: 18
+racket_rot
+  bounds: 851,132,56,56
+  index: 19
+racket_rot
+  bounds: 1,199,56,56
+  index: 20
+racket_rot
+  bounds: 60,199,56,56
+  index: 21
+racket_rot
+  bounds: 119,199,56,56
+  index: 22
+racket_rot
+  bounds: 178,199,56,56
+  index: 23
+rune
+  bounds: 46,575,12,12
+  index: 0
+rune
+  bounds: 61,575,12,12
+  index: 1
+rune
+  bounds: 76,575,12,12
+  index: 2
+rune
+  bounds: 91,575,12,12
+  index: 3
+skull
+  bounds: 761,537,16,16
+  index: -1
+slap_hand
+  bounds: 433,447,24,24
+  index: 0
+slap_hand
+  bounds: 460,447,24,24
+  index: 1
+slap_hand
+  bounds: 487,447,24,24
+  index: 2
+torch
+  bounds: 780,537,16,16
+  index: 0
+torch
+  bounds: 799,537,16,16
+  index: 1
+torch
+  bounds: 818,537,16,16
+  index: 2
+torch
+  bounds: 837,537,16,16
+  index: 3
+tut_tilt
+  bounds: 270,258,64,40
+  index: 0
+tut_tilt
+  bounds: 337,258,64,40
+  index: 1
+tut_tilt
+  bounds: 404,258,64,40
+  index: 2
+tut_tilt
+  bounds: 471,258,64,40
+  index: 3
+upg_0
+  bounds: 856,537,16,16
+  index: -1
+upg_1
+  bounds: 913,537,16,16
+  index: -1
+upg_10
+  bounds: 875,537,16,16
+  index: -1
+upg_11
+  bounds: 894,537,16,16
+  index: -1
+upg_2
+  bounds: 932,537,16,16
+  index: -1
+upg_3
+  bounds: 951,537,16,16
+  index: -1
+upg_4
+  bounds: 970,537,16,16
+  index: -1
+upg_5
+  bounds: 989,537,16,16
+  index: -1
+upg_6
+  bounds: 1,556,16,16
+  index: -1
+upg_7
+  bounds: 20,556,16,16
+  index: -1
+upg_8
+  bounds: 39,556,16,16
+  index: -1
+upg_9
+  bounds: 58,556,16,16
+  index: -1
+wall_corner_bottom_left
+  bounds: 77,556,16,16
+  index: -1
+wall_corner_bottom_right
+  bounds: 96,556,16,16
+  index: -1
+wall_corner_top_left
+  bounds: 115,556,16,16
+  index: -1
+wall_corner_top_right
+  bounds: 134,556,16,16
+  index: -1
+wall_left
+  bounds: 153,556,16,16
+  index: -1
+wall_mid
+  bounds: 172,556,16,16
+  index: -1
+wall_right
+  bounds: 191,556,16,16
+  index: -1
+wall_side_left
+  bounds: 210,556,16,16
+  index: -1
+wall_side_right
+  bounds: 229,556,16,16
+  index: -1
+wall_top
+  bounds: 248,556,16,16
+  index: -1
+wall_top_left
+  bounds: 267,556,16,16
+  index: -1
+wall_top_right
+  bounds: 286,556,16,16
+  index: -1
+wheel_bulb
+  bounds: 507,575,5,5
+  index: 0
+wheel_bulb
+  bounds: 515,575,5,5
+  index: 1
+wheel_hub
+  bounds: 862,447,22,22
+  index: -1
+wheel_pointer
+  bounds: 576,556,13,14
+  index: -1
+white
+  bounds: 573,575,1,1
+  index: -1

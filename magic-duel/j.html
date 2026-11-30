@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src &#x27;self&#x27;; script-src &#x27;sha256-gNH3qXjv9jomjAtUoCNLE8wxLN9ZIT6DOmV5FL5ixBk=&#x27;; style-src &#x27;self&#x27; &#x27;sha256-xvTAg1MplDhWs8oE7o/Nl6UDuZT7cUTDqQ8sFrsncso=&#x27;; img-src &#x27;self&#x27;; font-src &#x27;self&#x27;; connect-src &#x27;none&#x27;; object-src &#x27;none&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Convite para uma sala do Magic Duel</title>
+  <meta name="theme-color" content="#241c33">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="stylesheet" href="style.css">
+  <style>[hidden] { display: none !important; }
+.join { max-width: 640px; margin: 32px auto 0; text-align: center; }
+.join h1 { font: 400 clamp(26px, 5vw, 40px)/1.2 "Rocket", "Pixelify", sans-serif; color: var(--gold); margin: 6px 0 14px; }
+.join .code { font: 400 clamp(44px, 12vw, 72px)/1 "Rocket", "Pixelify", sans-serif; letter-spacing: .35em;
+  color: var(--gold); margin: 10px 0 18px; padding-left: .35em; text-shadow: 0 4px 0 var(--gold-shadow); }
+.join .actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin: 18px 0; }
+.join .note { color: var(--dim); }
+.join .mages { display: flex; justify-content: center; gap: 10px; margin: 4px 0 0; padding: 0; list-style: none; }
+.join .mages .sprite { margin: 0; }
+.join .m0 { background-image: url(img/aurora_idle.png); animation-delay: -0.00s; }
+.join .m1 { background-image: url(img/ignis_idle.png); animation-delay: -0.17s; }
+.join .m2 { background-image: url(img/grok_idle.png); animation-delay: -0.34s; }
+.join .m3 { background-image: url(img/nyx_idle.png); animation-delay: -0.51s; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="bar">
+    <a class="brand" href="./"><img src="img/icon-96.png" alt="" width="40" height="40"><span>Magic Duel</span></a>
+  </header>
+  <main class="section frame join">
+    <ul class="mages" aria-hidden="true"><li><div class="sprite m0"></div></li><li><div class="sprite m1"></div></li><li><div class="sprite m2"></div></li><li><div class="sprite m3"></div></li></ul>
+    <h1 data-k="h1">Convite para jogar</h1>
+    <p id="lead" data-k="lead" hidden>Um amigo abriu uma sala no Magic Duel. Código da sala:</p>
+    <p id="code" class="code" hidden></p>
+    <p id="bad" data-k="bad" hidden>Este link não tem um código de sala válido. Peça um convite novo.</p>
+    <p class="actions">
+      <a id="open" class="btn gold" data-k="open" hidden>Abrir no jogo</a>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.magicduel.app" data-k="store">Baixar na Google Play</a>
+    </p>
+    <p id="manual" data-k="manual" hidden>Sem o botão? Abra o Magic Duel e entre na sala que tem este código.</p>
+    <p class="note" data-k="note">Os celulares precisam estar no mesmo Wi-Fi, ou pertinho com o Bluetooth ligado.</p>
+    <p id="android" class="note" data-k="android" hidden>As salas funcionam no app para Android. Abra este link no celular.</p>
+  </main>
+</div>
+<script type="application/json" id="t">{"play": "https://play.google.com/store/apps/details?id=com.magicduel.app", "t": {"pt": {"title": "Convite para uma sala do Magic Duel", "h1": "Convite para jogar", "lead": "Um amigo abriu uma sala no Magic Duel. Código da sala:", "open": "Abrir no jogo", "store": "Baixar na Google Play", "manual": "Sem o botão? Abra o Magic Duel e entre na sala que tem este código.", "note": "Os celulares precisam estar no mesmo Wi-Fi, ou pertinho com o Bluetooth ligado.", "android": "As salas funcionam no app para Android. Abra este link no celular.", "bad": "Este link não tem um código de sala válido. Peça um convite novo.", "hl": "pt-BR"}, "en": {"title": "Invite to a Magic Duel room", "h1": "You're invited to play", "lead": "A friend opened a room in Magic Duel. Room code:", "open": "Open in the game", "store": "Get it on Google Play", "manual": "No button? Open Magic Duel and join the room with this code.", "note": "Both phones need the same Wi-Fi, or to be close together with Bluetooth on.", "android": "Rooms work in the Android app. Open this link on your phone.", "bad": "This link has no valid room code. Ask for a new invite.", "hl": "en"}, "es": {"title": "Invitación a una sala de Magic Duel", "h1": "Te invitan a jugar", "lead": "Un amigo abrió una sala en Magic Duel. Código de sala:", "open": "Abrir en el juego", "store": "Descargar en Google Play", "manual": "¿Sin botón? Abre Magic Duel y entra en la sala que tiene este código.", "note": "Los móviles deben estar en el mismo Wi-Fi, o cerca con el Bluetooth activado.", "android": "Las salas funcionan en la app de Android. Abre este enlace en el móvil.", "bad": "Este enlace no tiene un código de sala válido. Pide una invitación nueva.", "hl": "es"}, "fr": {"title": "Invitation à un salon Magic Duel", "h1": "Invitation à jouer", "lead": "Un ami a ouvert un salon dans Magic Duel. Code du salon :", "open": "Ouvrir dans le jeu", "store": "Télécharger sur Google Play", "manual": "Pas de bouton ? Ouvre Magic Duel et rejoins le salon qui a ce code.", "note": "Les téléphones doivent être sur le même Wi-Fi, ou proches avec le Bluetooth activé.", "android": "Les salons fonctionnent dans l'appli Android. Ouvre ce lien sur ton téléphone.", "bad": "Ce lien n'a pas de code de salon valide. Demande une nouvelle invitation.", "hl": "fr"}, "de": {"title": "Einladung in einen Magic-Duel-Raum", "h1": "Einladung zum Spielen", "lead": "Ein Freund hat in Magic Duel einen Raum geöffnet. Raumcode:", "open": "Im Spiel öffnen", "store": "Bei Google Play laden", "manual": "Kein Knopf? Öffne Magic Duel und tritt dem Raum mit diesem Code bei.", "note": "Die Handys brauchen dasselbe WLAN oder müssen nah beieinander sein, mit Bluetooth an.", "android": "Räume funktionieren in der Android-App. Öffne diesen Link auf dem Handy.", "bad": "Dieser Link enthält keinen gültigen Raumcode. Bitte um eine neue Einladung.", "hl": "de"}, "it": {"title": "Invito a una stanza di Magic Duel", "h1": "Sei invitato a giocare", "lead": "Un amico ha aperto una stanza in Magic Duel. Codice stanza:", "open": "Apri nel gioco", "store": "Scarica da Google Play", "manual": "Nessun pulsante? Apri Magic Duel ed entra nella stanza con questo codice.", "note": "I telefoni devono essere sulla stessa Wi-Fi, o vicini con il Bluetooth acceso.", "android": "Le stanze funzionano nell'app Android. Apri questo link sul telefono.", "bad": "Questo link non ha un codice stanza valido. Chiedi un nuovo invito.", "hl": "it"}, "id": {"title": "Undangan ke room Magic Duel", "h1": "Kamu diundang bermain", "lead": "Temanmu membuka room di Magic Duel. Kode room:", "open": "Buka di game", "store": "Unduh di Google Play", "manual": "Tidak ada tombol? Buka Magic Duel dan gabung ke room dengan kode ini.", "note": "Ponsel harus di Wi-Fi yang sama, atau berdekatan dengan Bluetooth menyala.", "android": "Room berjalan di aplikasi Android. Buka tautan ini di ponsel.", "bad": "Tautan ini tidak berisi kode room yang valid. Minta undangan baru.", "hl": "id"}, "ru": {"title": "Приглашение в комнату Magic Duel", "h1": "Тебя зовут играть", "lead": "Друг открыл комнату в Magic Duel. Код комнаты:", "open": "Открыть в игре", "store": "Скачать в Google Play", "manual": "Нет кнопки? Открой Magic Duel и войди в комнату с этим кодом.", "note": "Телефоны должны быть в одной сети Wi-Fi или рядом с включённым Bluetooth.", "android": "Комнаты работают в приложении для Android. Открой ссылку на телефоне.", "bad": "В этой ссылке нет правильного кода комнаты. Попроси новое приглашение.", "hl": "ru"}, "uk": {"title": "Запрошення до кімнати Magic Duel", "h1": "Тебе кличуть грати", "lead": "Друг відкрив кімнату в Magic Duel. Код кімнати:", "open": "Відкрити в грі", "store": "Завантажити з Google Play", "manual": "Немає кнопки? Відкрий Magic Duel і увійди до кімнати з цим кодом.", "note": "Телефони мають бути в одній мережі Wi-Fi або поруч з увімкненим Bluetooth.", "android": "Кімнати працюють у застосунку для Android. Відкрий посилання на телефоні.", "bad": "У цьому посиланні немає правильного коду кімнати. Попроси нове запрошення.", "hl": "uk"}, "tr": {"title": "Magic Duel odasına davet", "h1": "Oynamaya davetlisin", "lead": "Bir arkadaşın Magic Duel'de oda açtı. Oda kodu:", "open": "Oyunda aç", "store": "Google Play'den indir", "manual": "Düğme yok mu? Magic Duel'i aç ve bu koda sahip odaya katıl.", "note": "Telefonlar aynı Wi-Fi ağında ya da Bluetooth açık şekilde yan yana olmalı.", "android": "Odalar Android uygulamasında çalışır. Bu bağlantıyı telefonda aç.", "bad": "Bu bağlantıda geçerli bir oda kodu yok. Yeni bir davet iste.", "hl": "tr"}, "pl": {"title": "Zaproszenie do pokoju Magic Duel", "h1": "Zaproszenie do gry", "lead": "Znajomy otworzył pokój w Magic Duel. Kod pokoju:", "open": "Otwórz w grze", "store": "Pobierz z Google Play", "manual": "Brak przycisku? Otwórz Magic Duel i dołącz do pokoju z tym kodem.", "note": "Telefony muszą być w tej samej sieci Wi-Fi albo blisko siebie z włączonym Bluetoothem.", "android": "Pokoje działają w aplikacji na Androida. Otwórz ten link na telefonie.", "bad": "Ten link nie ma poprawnego kodu pokoju. Poproś o nowe zaproszenie.", "hl": "pl"}, "vi": {"title": "Lời mời vào phòng Magic Duel", "h1": "Bạn được mời chơi", "lead": "Bạn của bạn đã mở một phòng trong Magic Duel. Mã phòng:", "open": "Mở trong game", "store": "Tải trên Google Play", "manual": "Không có nút? Mở Magic Duel và vào phòng có mã này.", "note": "Các điện thoại cần chung Wi-Fi, hoặc ở gần nhau và bật Bluetooth.", "android": "Phòng chơi chạy trên ứng dụng Android. Hãy mở liên kết này trên điện thoại.", "bad": "Liên kết này không có mã phòng hợp lệ. Hãy xin lời mời mới.", "hl": "vi"}, "zh": {"title": "Magic Duel 房间邀请", "h1": "邀请你来玩", "lead": "你的朋友在 Magic Duel 里开了一个房间。房间码：", "open": "在游戏中打开", "store": "在 Google Play 下载", "manual": "没有按钮？打开 Magic Duel，加入这个房间码的房间。", "note": "手机需连同一个 Wi-Fi，或靠近并打开蓝牙。", "android": "房间功能在安卓应用中使用。请在手机上打开此链接。", "bad": "这个链接没有有效的房间码。请让朋友重新邀请。", "hl": "zh-Hans"}, "ja": {"title": "Magic Duelの部屋への招待", "h1": "あそびの招待", "lead": "友だちがMagic Duelで部屋を作りました。部屋コード：", "open": "ゲームで開く", "store": "Google Playで入手", "manual": "ボタンがない？Magic Duelを開いて、このコードの部屋に参加してね。", "note": "同じWi-Fiにつなぐか、Bluetoothをオンにして近くに置いてね。", "android": "部屋はAndroidアプリで使えます。このリンクをスマホで開いてね。", "bad": "このリンクには正しい部屋コードがありません。新しい招待をもらってね。", "hl": "ja"}, "ko": {"title": "Magic Duel 방 초대", "h1": "함께 놀자는 초대", "lead": "친구가 Magic Duel에서 방을 만들었어요. 방 코드:", "open": "게임에서 열기", "store": "Google Play에서 받기", "manual": "버튼이 없나요? Magic Duel을 열고 이 코드의 방에 참가하세요.", "note": "같은 Wi-Fi에 연결하거나, 블루투스를 켜고 가까이 두세요.", "android": "방은 안드로이드 앱에서 쓸 수 있어요. 이 링크를 휴대폰에서 여세요.", "bad": "이 링크에는 올바른 방 코드가 없어요. 새 초대를 받아 주세요.", "hl": "ko"}}}</script>
+<script>(function () {
+  var data = JSON.parse(document.getElementById('t').textContent);
+  var T = data.t;
+  var want = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ''];
+  var lang = null;
+  for (var i = 0; i < want.length && !lang; i++) {
+    var base = String(want[i]).toLowerCase().split('-')[0];
+    if (base === 'in') base = 'id';
+    if (Object.prototype.hasOwnProperty.call(T, base)) lang = base;
+  }
+  var t = T[lang || 'en'];
+  document.documentElement.lang = t.hl;
+  document.title = t.title;
+  var els = document.querySelectorAll('[data-k]');
+  for (var j = 0; j < els.length; j++) els[j].textContent = t[els[j].getAttribute('data-k')];
+  function show(id) { document.getElementById(id).hidden = false; }
+  // the code is untrusted input: only exactly four room-code characters are ever used
+  var r = null;
+  try { r = new URLSearchParams(window.location.search).get('r'); } catch (e) { r = null; }
+  if (typeof r !== 'string' || !/^[ABCDEFGHJKMNPRSTUVWXYZ34679]{4}$/.test(r)) { show('bad'); return; }
+  document.getElementById('code').textContent = r;
+  show('lead'); show('code'); show('manual');
+  if (/Android/i.test(navigator.userAgent)) {
+    var a = document.getElementById('open');
+    a.href = 'intent://j?r=' + r + '#Intent;scheme=magicduel;package=com.magicduel.app;S.browser_fallback_url='
+      + encodeURIComponent(data.play) + ';end';
+    a.hidden = false;
+  } else {
+    show('android');
+  }
+})();</script>
+</body>
+</html>
