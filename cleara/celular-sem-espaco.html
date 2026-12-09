@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Celular sem espaço? Como liberar memória no Android</title>
+  <meta name="description" content="O que fazer quando o celular Android está sem espaço: WhatsApp, Samsung, Xiaomi e Motorola, cache, apps grandes, Google Fotos, cartão SD e fotos mais leves." />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Celular sem espaço? Como liberar memória no Android" />
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="pt_BR" />
+  <style>
+    :root {
+      --bg: #f5f4ef;
+      --card: #ffffff;
+      --ink: #161b26;
+      --muted: #5e6675;
+      --mint: #0f9d75;
+      --mint-soft: #e6f7f1;
+      --border: #e5e2d9;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+    .wrap { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+    header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 40px; }
+    .brand { font-size: 26px; font-weight: 900; letter-spacing: -0.8px; text-decoration: none; color: var(--ink); }
+    .brand span { color: var(--mint); }
+    nav a { margin-left: 18px; text-decoration: none; color: var(--muted); font-weight: 600; font-size: 14px; }
+    nav a:hover { color: var(--ink); }
+    .hero { background: var(--card); border: 1px solid var(--border); border-radius: 26px; padding: 36px 28px; margin-bottom: 24px; }
+    .pill { display: inline-block; background: var(--mint-soft); color: var(--mint); font-weight: 700; font-size: 13px; padding: 6px 12px; border-radius: 999px; margin-bottom: 14px; }
+    h1 { font-size: clamp(28px, 4.5vw, 42px); line-height: 1.15; margin: 0 0 14px; letter-spacing: -1px; }
+    .lead { font-size: 17px; color: var(--muted); margin: 0 0 24px; max-width: 680px; }
+    .cta { display: inline-block; background: var(--ink); color: #fff; text-decoration: none; font-weight: 700; padding: 14px 24px; border-radius: 14px; font-size: 16px; }
+    .cta:hover { opacity: 0.92; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin: 24px 0; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 22px; }
+    .card h2 { font-size: 18px; margin: 0 0 8px; }
+    .card p { margin: 0; font-size: 14.5px; color: var(--muted); }
+    table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--border); border-radius: 16px; overflow: hidden; margin: 18px 0 28px; font-size: 14.5px; }
+    th, td { padding: 13px 16px; border-bottom: 1px solid var(--border); text-align: left; }
+    th { background: #efede6; font-weight: 700; }
+    tr:last-child td { border-bottom: 0; }
+    h3 { font-size: 20px; margin: 32px 0 10px; }
+    details { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 14px 18px; margin-bottom: 10px; }
+    summary { font-weight: 700; cursor: pointer; }
+    details p { margin: 10px 0 0; color: var(--muted); font-size: 14.5px; }
+    footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--border); font-size: 13.5px; color: var(--muted); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+    footer a { color: var(--ink); text-decoration: none; font-weight: 600; }
+    h2.sec { font-size: 22px; margin: 36px 0 10px; letter-spacing: -0.3px; }
+    .note { font-size: 13.5px; color: var(--muted); }
+    .wrap ol, .wrap ul { padding-left: 22px; }
+    .wrap li { margin-bottom: 6px; }
+    .byline { font-size: 13.5px; color: var(--muted); margin: 0 0 18px; }
+    a:focus-visible, summary:focus-visible { outline: 3px solid var(--mint); outline-offset: 3px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="./index.html">cleara<span>.</span></a>
+      <nav>
+        <a href="./index.html">O app</a>
+        <a href="./index.html#precos">Preços</a>
+      </nav>
+    </header>
+
+    <main>
+      <article>
+        <section class="hero">
+          <h1>Celular sem espaço: o que fazer no Android</h1>
+          <p class="lead">Para liberar espaço no celular Android, comece pelo que mais ocupa: vídeos e fotos recebidos no WhatsApp, a galeria e apps grandes. Veja o uso em Configurações &gt; Armazenamento, limpe o cache dos apps que mais crescem, mova fotos para a nuvem ou cartão SD e deixe fotos e vídeos mais leves em vez de apagá-los.</p>
+          <!-- AUTOR: o dono escolhe o nome e a experiência de quem assina. Só escrever "testado em celulares reais" depois de testar os caminhos abaixo em aparelhos de verdade. -->
+          <p class="byline">Atualizado em dezembro de 2026. Os nomes dos menus mudam conforme a marca e a versão do Android; se não achar um item, use a busca das Configurações.</p>
+        </section>
+
+        <h2 class="sec" id="ver-uso">1. Veja o que está ocupando</h2>
+        <p>Antes de apagar qualquer coisa, descubra para onde foi o espaço. Abra <strong>Configurações &gt; Armazenamento</strong>. O celular mostra quanto ocupam fotos e vídeos, apps, áudio, documentos e sistema.</p>
+        <ul>
+          <li><strong>Samsung:</strong> Configurações &gt; Assistência do aparelho (em algumas versões, Cuidados com o dispositivo) &gt; Armazenamento.</li>
+          <li><strong>Xiaomi, Redmi e Poco:</strong> app Segurança &gt; Limpeza, ou Configurações &gt; Sobre o telefone &gt; Armazenamento.</li>
+          <li><strong>Motorola:</strong> Configurações &gt; Armazenamento. Muitos modelos também vêm com o app Files, do Google, que tem uma aba de limpeza.</li>
+        </ul>
+
+        <h2 class="sec" id="whatsapp">2. Libere espaço do WhatsApp sem apagar as conversas</h2>
+        <p>Vídeos, fotos e áudios recebidos em grupos costumam ser o que mais enche a memória. Dá para apagar só a mídia e manter as mensagens.</p>
+        <ol>
+          <li>No WhatsApp, abra <strong>Configurações &gt; Armazenamento e dados &gt; Gerenciar armazenamento</strong>. Ali aparecem os arquivos grandes e as conversas que mais ocupam.</li>
+          <li>Entre numa conversa da lista e apague só os arquivos que não quer guardar.</li>
+          <li>Em <strong>Armazenamento e dados &gt; Download automático de mídia</strong>, desligue o download de vídeos (ou de tudo) para que os grupos não voltem a encher o celular.</li>
+          <li>Em <strong>Configurações &gt; Conversas &gt; Visibilidade de mídia</strong>, você pode impedir que a mídia recebida apareça na galeria. Isso não libera espaço sozinho, mas separa o que é do grupo das suas fotos.</li>
+        </ol>
+
+        <h2 class="sec" id="fotos">3. Fotos e vídeos: sem apagar o que importa</h2>
+        <ul>
+          <li><strong>Google Fotos:</strong> com o backup ativo, use a opção <strong>Liberar espaço</strong>. Ela apaga do celular as cópias que já estão salvas na nuvem. O espaço grátis da conta Google é de 15 GB, dividido com Gmail e Drive.</li>
+          <li><strong>Cartão SD:</strong> se o celular tiver entrada para cartão, configure a câmera para salvar nele e mova as pastas antigas pelo app de arquivos. Muitos modelos recentes não têm essa entrada.</li>
+          <li><strong>Fotos repetidas e borradas:</strong> fotos tiradas em sequência e capturas de tela antigas ocupam espaço sem você perceber. Revise as maiores pastas primeiro.</li>
+          <li><strong>Deixar mais leve em vez de apagar:</strong> um app de compressão diminui o tamanho de cada foto e vídeo e mantém o arquivo no celular.</li>
+        </ul>
+
+        <h2 class="sec" id="cache">4. Limpe o cache dos apps</h2>
+        <p>Cache são arquivos temporários que o app recria quando precisa. Abra <strong>Configurações &gt; Apps</strong>, escolha o app, toque em <strong>Armazenamento</strong> e depois em <strong>Limpar cache</strong>. Comece pelos que mais crescem, como redes sociais e navegador.</p>
+        <p class="note">Não toque em "Limpar dados" ou "Limpar armazenamento" sem saber o que faz: isso apaga o login e os arquivos do app.</p>
+
+        <h2 class="sec" id="apps">5. Tire os apps grandes que você não usa</h2>
+        <p>Na Play Store, toque na sua foto de perfil &gt; <strong>Gerenciar apps e dispositivo &gt; Gerenciar</strong>. Dá para ordenar por tamanho e desinstalar vários de uma vez. A Play Store também tem a opção de arquivar apps pouco usados: o app sai do celular, mas seus dados ficam guardados para quando você reinstalar.</p>
+
+        <h2 class="sec" id="outros">6. O que são "Outros arquivos" e "Sistema"</h2>
+        <p><strong>Sistema</strong> é o próprio Android e suas atualizações; não dá para limpar. <strong>Outros arquivos</strong> costuma juntar downloads, arquivos de apps e backups antigos. Abra o app de arquivos, entre na pasta <strong>Download</strong> e apague PDFs, instaladores e vídeos que você não precisa mais. Reiniciar o celular às vezes também libera arquivos temporários.</p>
+
+        <h2 class="sec" id="cleara">7. Onde o Cleara ajuda</h2>
+        <p>O Cleara cuida da parte das fotos e vídeos: deixa cada arquivo mais leve sem apagar, mostra o original e a versão leve na lupa 4× antes de confirmar e encontra fotos repetidas e em sequência. Ele não limpa cache nem desinstala apps; para isso, use os passos 4 e 5. Os primeiros 500 MB são grátis.</p>
+        <p><a class="cta" href="https://play.google.com/store/apps/details?id=br.app.cleara&amp;referrer=utm_source%3Dsite%26utm_content%3Dguia">Baixar o Cleara na Google Play</a></p>
+      </article>
+    </main>
+
+    <footer>
+      <span>© 2026 Cleara</span>
+      <span>
+        <a href="./index.html">Início</a> &nbsp;•&nbsp;
+        <a href="./privacy.html">Privacidade</a> &nbsp;•&nbsp;
+        <a href="./terms.html">Termos de uso</a>
+      </span>
+    </footer>
+  </div>
+</body>
+</html>

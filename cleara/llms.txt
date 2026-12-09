@@ -1,0 +1,17 @@
+# Cleara
+
+> App Android que libera espaço no celular deixando fotos e vídeos mais leves, sem apagar nenhum deles. A compressão acontece no próprio celular, offline. Compare o original e a versão leve na lupa 4× antes de confirmar. Android 8 ou mais novo. Os primeiros 500 MB são grátis; o Pro custa R$ 9,90 por mês, R$ 39,90 por ano ou R$ 59,90 uma vez.
+
+Lançamento no Brasil, em português.
+
+## Páginas
+
+- [Início](./index.html): o que o app faz, preços e perguntas frequentes
+- [Celular sem espaço](./celular-sem-espaco.html): guia para liberar memória no Android (WhatsApp, Samsung, Xiaomi, Motorola, cache, apps, Google Fotos, cartão SD)
+- [Preços](./pricing.md): planos em texto simples
+- [Privacidade](./privacy.html): política de privacidade
+- [Termos de uso](./terms.html)
+
+## App
+
+- [Google Play](https://play.google.com/store/apps/details?id=br.app.cleara)
