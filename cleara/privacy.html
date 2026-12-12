@@ -47,7 +47,7 @@ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);color:v
         <li>Cleara has no account, no login and no developer server. We operate no backend that receives your data.</li>
         <li>Your photos, videos, screenshots, Vault files, filenames, GPS metadata and biometric data are processed <strong>only on your device</strong>. They are never uploaded to us or to anyone else by the app.</li>
         <li>We do not sell your personal information and we do not use analytics, crash-reporting or profiling SDKs. The optional ads in section 5 are served by Google, which may use advertising identifiers as explained there.</li>
-        <li>The only network features are Google services: Google Play Billing (purchases), Google Play In-App Review, Google's consent form (UMP), Google Play Integrity (if configured in a build), Google Play Install Referrer (referral code) and, only if you are eligible and consent allows it, one optional Google rewarded video ad.</li>
+        <li>The only network features are Google services: Google Play Billing (purchases), Google Play In-App Review, Google's consent form (UMP), Google Play Integrity (if configured in a build), Google Play Install Referrer (referral code), Google ML Kit (model download and usage diagnostics; your photos stay on your device) and, only if you are eligible and consent allows it, one optional Google rewarded video ad.</li>
       </ul>
 
       <h2>2. Data that stays on your device</h2>
@@ -73,6 +73,7 @@ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);color:v
         <li><strong>Google User Messaging Platform (UMP):</strong> each time the app opens, including for Cleara Pro users, Cleara asks Google's consent service whether a consent or privacy message is required for your region (for example the EEA, the UK and Switzerland) and shows it if needed. This request sends technical data such as IP address and device information to Google. Your choices are stored by Google's SDK on your device (see section 5 on how to change them).</li>
         <li><strong>Google Play Integrity (only in builds where configured):</strong> may request a device/app integrity check from Google Play services. Cleara has no backend, so the verdict is not sent to us or to any developer server.</li>
         <li><strong>Google Play Install Referrer:</strong> on first launch, Cleara asks Google Play which link the app was installed from, only to read a friend's referral code if there is one. Only that code is kept, on your device; nothing is sent to us.</li>
+        <li><strong>Google ML Kit (face and text detection):</strong> used to pick the best photo of a burst and to spot receipts and codes in screenshots. The analysis runs on your device and the app does not upload your photos. Google Play services may download the detection models, and ML Kit sends Google usage and diagnostics data (such as device model, system version, app version, an identifier, and performance and error metrics), as described in <a href="https://developers.google.com/ml-kit/android-data-disclosure" rel="noopener">Google's ML Kit data disclosure</a>.</li>
         <li><strong>Google Mobile Ads SDK (optional rewarded video):</strong> see section 5.</li>
       </ul>
 
@@ -125,7 +126,7 @@ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);color:v
         <li>O Cleara não tem conta, login nem servidor do desenvolvedor. Não operamos nenhum backend que receba seus dados.</li>
         <li>Suas fotos, vídeos, prints, arquivos do Cofre, nomes de arquivo, metadados de GPS e dados biométricos são processados <strong>somente no seu aparelho</strong>. O app nunca os envia a nós nem a terceiros.</li>
         <li>Não vendemos suas informações pessoais e não usamos SDKs de análise, relatório de falhas ou perfilamento. Os anúncios opcionais da seção 5 são servidos pelo Google, que pode usar identificadores de publicidade, como explicado lá.</li>
-        <li>Os únicos recursos de rede são serviços do Google: Google Play Billing (compras), Avaliação no app do Google Play, formulário de consentimento (UMP), Google Play Integrity (se configurado na versão), Google Play Install Referrer (código de indicação) e, somente se você for elegível e o consentimento permitir, um vídeo premiado opcional do Google.</li>
+        <li>Os únicos recursos de rede são serviços do Google: Google Play Billing (compras), Avaliação no app do Google Play, formulário de consentimento (UMP), Google Play Integrity (se configurado na versão), Google Play Install Referrer (código de indicação), Google ML Kit (download do modelo e diagnósticos de uso; suas fotos ficam no aparelho) e, somente se você for elegível e o consentimento permitir, um vídeo premiado opcional do Google.</li>
       </ul>
 
       <h2>2. Dados que ficam no aparelho</h2>
@@ -151,6 +152,7 @@ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);color:v
         <li><strong>Google User Messaging Platform (UMP):</strong> sempre que o app é aberto, inclusive para usuários Cleara Pro, o Cleara consulta o serviço de consentimento do Google para saber se há mensagem de consentimento ou de privacidade obrigatória na sua região (por exemplo EEE, Reino Unido e Suíça) e a exibe se necessário. Essa consulta envia ao Google dados técnicos como endereço IP e informações do aparelho. Suas escolhas ficam armazenadas pelo SDK do Google no aparelho (veja na seção 5 como alterá-las).</li>
         <li><strong>Google Play Integrity (só em versões em que estiver configurado):</strong> pode solicitar ao Google Play services uma verificação de integridade do aparelho/app. O Cleara não tem backend; o veredito não é enviado a nós nem a servidor do desenvolvedor.</li>
         <li><strong>Google Play Install Referrer:</strong> na primeira abertura, o Cleara pergunta ao Google Play de qual link o app foi instalado, só para ler o código de indicação de um amigo, se houver. Só esse código é guardado, no seu aparelho; nada é enviado a nós.</li>
+        <li><strong>Google ML Kit (detecção de rostos e de texto):</strong> usado para escolher a melhor foto de uma sequência e para achar comprovantes e códigos nos prints. A análise roda no seu aparelho e o app não envia suas fotos. O Google Play services pode baixar os modelos de detecção, e o ML Kit envia ao Google dados de uso e diagnóstico (como modelo do aparelho, versão do sistema, versão do app, um identificador e métricas de desempenho e de erro), conforme a <a href="https://developers.google.com/ml-kit/android-data-disclosure" rel="noopener">divulgação de dados do ML Kit</a>.</li>
         <li><strong>Google Mobile Ads SDK (vídeo premiado opcional):</strong> veja a seção 5.</li>
       </ul>
 
